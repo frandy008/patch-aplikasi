@@ -23,3 +23,13 @@
 ## 1.3.3
 - Penambahan limit pada keterangan absensi agar tidak terlalu lama untuk load data nya
 - Fix bug keterangan Absensi
+
+<br/>
+
+## 1.3.6
+- Disable render html on public folder
+
+<br/>
+
+## 1.3.7
+- Perbaikan laporan dimana WFA serta pengaturan LeavaType yang baru tidak muncul
