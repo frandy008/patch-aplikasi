@@ -33,3 +33,9 @@
 
 ## 1.3.7
 - Perbaikan laporan dimana WFA serta pengaturan LeavaType yang baru tidak muncul
+
+<br/>
+
+## 1.3.8
+- Perbaikan bug pada Data > Print rekap TPP
+- Perbaikan bug pada Mobile > Reset Device
