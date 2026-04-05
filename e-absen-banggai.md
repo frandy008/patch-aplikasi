@@ -39,3 +39,9 @@
 ## 1.3.8
 - Perbaikan bug pada Data > Print rekap TPP
 - Perbaikan bug pada Mobile > Reset Device
+
+<br/>
+
+## 1.3.9
+- Update Algoritma Lisensi Menggunakan RS256
+
